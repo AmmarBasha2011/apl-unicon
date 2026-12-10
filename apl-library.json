@@ -3,7 +3,7 @@
  "package": "unicon",
  "version": "1.0.0",
  "title": "مكتبة unicon للغة APL",
- "description": "مكتبة unicon للغة APL. كلمات عربية للغة APL تلف حزمة unicon.",
+ "description": "الاتصال بأجهزة الشبكة وإدارتها بأسماء عربية: المنصّات والخدمات.",
  "entry": "unicon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
